@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#006591",
+                    "inverse-surface": "#213145",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#004c6e",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#5c3800",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-secondary-fixed": "#001e2f",
+                    "error": "#ba1a1a",
+                    "tertiary": "#855300",
+                    "primary-fixed-dim": "#4ae176",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f8f9ff",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "primary-fixed": "#6bff8f",
+                    "inverse-primary": "#4ae176",
+                    "tertiary-fixed": "#ffddb8",
+                    "on-surface-variant": "#3d4a3d",
+                    "surface-container-low": "#eff4ff",
+                    "on-error-container": "#93000a",
+                    "primary": "#006e2f",
+                    "on-surface": "#0b1c30",
+                    "surface-variant": "#d3e4fe",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "secondary-container": "#39b8fd",
+                    "surface-dim": "#cbdbf5",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#004b1e",
+                    "secondary-fixed-dim": "#89ceff",
+                    "tertiary-container": "#ef9900",
+                    "secondary-fixed": "#c9e6ff",
+                    "on-primary-fixed-variant": "#005321",
+                    "surface": "#f8f9ff",
+                    "background": "#f8f9ff",
+                    "outline-variant": "#bccbb9",
+                    "on-secondary-container": "#004666",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-background": "#0b1c30",
+                    "primary-container": "#22c55e",
+                    "surface-container": "#e5eeff",
+                    "outline": "#6d7b6c",
+                    "on-primary-fixed": "#002109",
+                    "surface-tint": "#006e2f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-gap-lg": "24px",
+                    "container-padding": "20px",
+                    "stack-gap-sm": "8px",
+                    "section-margin": "32px",
+                    "card-inner-padding": "24px",
+                    "stack-gap-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Lexend"],
+                    "label-caps": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "data-viz": ["Inter"],
+                    "display-lg": ["Lexend"],
+                    "title-sm": ["Lexend"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "data-viz": ["12px", {"lineHeight": "12px", "fontWeight": "500"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-ai-gradient {
+            background: linear-gradient(135deg, #22c55e 0%, #0ea5e9 100%);
+        }
+        .soft-card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- iPhone 14 Pro Frame Simulation Container -->
+<div class="relative mx-auto my-8 w-[393px] min-h-[852px] bg-surface-container-lowest overflow-hidden flex flex-col soft-card-shadow rounded-[48px] border-[8px] border-on-surface">
+<!-- TopAppBar (Shared Component) -->
+<header class="bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md text-slate-900 dark:text-slate-100 flex justify-between items-center w-full px-5 h-16 docked full-width top-0 sticky z-50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="close-up of a smiling young professional woman with natural lighting in a bright, modern interior setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnEiYh0Ezzj_cF7UkYa7oJ2O6Frz7gclWmruZS-gtuU69NDOTa93NGkRxJufCri1_Fq4uPA5Xz4n8Z389xh0kxjNOVaeiiNOcb0JJWs8c0wSY8oZszTwohLOW7yzhDJnVzPWHldfyL4BMu4pxRfYEE2MaFP5ZkRwgLVe07jo_gpZpmGsdadR_tEOqoK04zi9ctZnGTgZjnaPSyA3YiOFINwtrYn6CpVStJ21MESXD3HSpi63V51p8WHKaDhEF95KAX5qtP3tPkjgRa"/>
+</div>
+<span class="text-xl font-bold text-green-600 dark:text-green-400 tracking-tight font-lexend">NutriAI</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-green-500 dark:text-green-400" data-icon="local_fire_department">local_fire_department</span>
+</button>
+</header>
+<main class="flex-1 px-container-padding pb-32">
+<!-- Search Bar Section -->
+<section class="mt-stack-gap-md">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-outline" data-icon="search">search</span>
+<input class="w-full h-[56px] pl-12 pr-12 bg-surface-container-low border-none rounded-[24px] focus:ring-2 focus:ring-primary text-body-md font-body-md placeholder:text-outline transition-all" placeholder="Search for food or brand..." type="text"/>
+<button class="absolute right-4 w-8 h-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+</div>
+</section>
+<!-- AI Camera Scan (Central Primary Logging) -->
+<section class="mt-section-margin">
+<div class="relative p-1 bg-ai-gradient rounded-[32px]">
+<button class="w-full bg-white dark:bg-slate-900 rounded-[28px] py-card-inner-padding px-6 flex flex-col items-center justify-center gap-stack-gap-md transition-transform active:scale-95 duration-200">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined text-[32px]" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div class="text-center">
+<h2 class="text-headline-md font-headline-md text-on-surface">AI Camera Scan</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">Identify nutrients instantly with one photo</p>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 bg-surface-container rounded-full">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-data-viz font-data-viz text-secondary">Sparkle AI Powered</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Smart Suggestions (History-based) -->
+<section class="mt-section-margin">
+<div class="flex justify-between items-end mb-stack-gap-md">
+<h3 class="text-title-sm font-title-sm text-on-surface">Smart Suggestions</h3>
+<span class="text-label-caps font-label-caps text-primary uppercase cursor-pointer">View History</span>
+</div>
+<!-- Bento Grid Layout for Suggestions -->
+<div class="grid grid-cols-2 gap-stack-gap-md">
+<div class="col-span-1 bg-surface-container-lowest rounded-[24px] p-4 soft-card-shadow flex flex-col justify-between h-[160px] border border-surface-container">
+<div>
+<span class="text-label-caps font-label-caps text-on-surface-variant">RECENT</span>
+<h4 class="text-title-sm font-title-sm text-on-surface mt-1 leading-tight">Morning Coffee</h4>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-data-viz font-data-viz text-on-surface-variant">45 kcal</span>
+<button class="w-8 h-8 rounded-full bg-primary-container text-white flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="col-span-1 bg-surface-container-lowest rounded-[24px] p-4 soft-card-shadow flex flex-col justify-between h-[160px] border border-surface-container">
+<div>
+<span class="text-label-caps font-label-caps text-on-surface-variant">FREQUENT</span>
+<h4 class="text-title-sm font-title-sm text-on-surface mt-1 leading-tight">Chicken Salad</h4>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-data-viz font-data-viz text-on-surface-variant">320 kcal</span>
+<button class="w-8 h-8 rounded-full bg-primary-container text-white flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<div class="col-span-2 bg-surface-container-low rounded-[24px] p-4 flex items-center justify-between border border-primary/10">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="bakery_dining">bakery_dining</span>
+</div>
+<div>
+<h4 class="text-body-lg font-title-sm text-on-surface">Whole Grain Toast</h4>
+<p class="text-data-viz font-data-viz text-on-surface-variant">Suggested based on breakfast pattern</p>
+</div>
+</div>
+<button class="px-4 py-2 bg-primary text-white rounded-full text-label-caps font-label-caps active:scale-95 transition-transform">
+                            LOG
+                        </button>
+</div>
+</div>
+</section>
+<!-- Quick Add / Manual Logging -->
+<section class="mt-section-margin">
+<h3 class="text-title-sm font-title-sm text-on-surface mb-stack-gap-md">Quick Actions</h3>
+<div class="grid grid-cols-4 gap-stack-gap-md">
+<div class="flex flex-col items-center gap-2">
+<button class="w-14 h-14 rounded-2xl bg-surface-container-high text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+</button>
+<span class="text-label-caps font-label-caps">Water</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="w-14 h-14 rounded-2xl bg-surface-container-high text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="barcode_scanner">barcode_scanner</span>
+</button>
+<span class="text-label-caps font-label-caps">Scan</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="w-14 h-14 rounded-2xl bg-surface-container-high text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+<span class="text-label-caps font-label-caps">Recent</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="w-14 h-14 rounded-2xl bg-surface-container-high text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+</button>
+<span class="text-label-caps font-label-caps">Recipe</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component) -->
+<!-- Logic: "Log" is the active tab for this screen -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-slate-100 dark:border-slate-800 shadow-[0_-10px_25px_-5px_rgba(0,0,0,0.05)] rounded-t-[32px]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:text-green-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-lexend text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:text-green-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="Insights">insights</span>
+<span class="font-lexend text-[10px] font-medium">Habits</span>
+</a>
+<a class="flex flex-col items-center justify-center text-green-600 dark:text-green-400 bg-green-50 dark:bg-green-900/30 rounded-2xl px-3 py-1 scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-lexend text-[10px] font-medium">Log</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:text-green-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-lexend text-[10px] font-medium">Coach</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:text-green-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-lexend text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+<!-- Home Indicator (iOS styling) -->
+<div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-on-surface/10 rounded-full z-[60]"></div>
+</div>
+</body></html>
